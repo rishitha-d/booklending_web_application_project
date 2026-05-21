@@ -1,0 +1,56 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background:
+    radial-gradient(ellipse 90% 60% at 50% -10%, rgba(155, 27, 110, 0.18), transparent),
+    radial-gradient(ellipse 50% 40% at 100% 100%, rgba(155, 27, 110, 0.08), transparent),
+    var(--bg);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  border-top: 4px solid var(--accent);
+}
+
+.login-title {
+  font-family: var(--serif);
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+}
+
+.login-sub {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.demo-hint {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: var(--accent-light);
+  margin-left: -1.25rem;
+  margin-right: -1.25rem;
+  margin-bottom: -1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.demo-hint p {
+  margin: 0.25rem 0;
+}
+
+.demo-hint code {
+  background: var(--surface);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+}
